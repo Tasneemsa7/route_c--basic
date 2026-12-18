@@ -7,6 +7,7 @@ namespace assigment3
     internal class Program
     {
         static void Main(string[] args)
+
         {
             #region 1- Write a program that takes a number from the user then print yes if that number can be divided by 3 and 4 otherwise print no
             //Console.WriteLine("Enter your number: ");
@@ -132,14 +133,22 @@ namespace assigment3
             //Console.Write(number * 11 + " ");
             //Console.Write(number * 12);
             #endregion
+
             #region 7 - Write a program that allows to user to insert number then print all even numbers between 1 to this number
-            //Console.WriteLine("Enter a number:");
-            //int.TryParse(Console.ReadLine(), out int number);
-            //Console.WriteLine("Even numbers between 1 and {number} are:");
-            //for (int i = 2; i <= number; i += 2)
-            //{
-            //    Console.Write(i + " ");
-            //}
+        //    Console.WriteLine("Enter a number:");
+        //    int.TryParse(Console.ReadLine(), out int number);
+        //    Console.WriteLine($"Even numbers between 1 and {number} are:");
+
+        //    int x = 2;
+        //T:
+        //    if (x <= number)
+        //    {
+        //        Console.Write(x + " ");
+        //        x += 2;
+
+        //    }
+
+        //    goto T;
             #endregion
             #region 8- Write a program that takes two integers then prints the power.
             //Console.WriteLine("Enter frist number: ");
@@ -207,7 +216,11 @@ namespace assigment3
             //}
 
             #endregion
+
+
+
+
+
         }
     }
 }
-
